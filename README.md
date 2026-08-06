@@ -30,3 +30,6 @@
 <a href="https://twitter.com/@sourabh_sutar99" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@sourabh_sutar99" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/@sourabhforsnake1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@sourabhforsnake1" height="30" width="40" /></a>
 </p>
+
+<div align="center">
+  <img src="Lotus_blue_299.jpeg" alt="Lotus Banner" width="100%">
